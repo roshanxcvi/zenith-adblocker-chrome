@@ -4,7 +4,7 @@
 
 ### A Chrome MV3 Ad Blocker & Privacy Guard
 
-**Developed by [roshanxcvi](https://github.com/roshanxcvi)** · **Support:** zenithadblocker@gmail.com
+**Developed by [roshanxcvi](https://github.com/roshanxcvi)[viraj2395](https://github.com/Viraj2395)** · **Support:** zenithadblocker@gmail.com
 
 ![Version](https://img.shields.io/badge/version-1.3.3-00e676?style=for-the-badge)
 ![Chrome](https://img.shields.io/badge/Chrome-MV3-4285F4?style=for-the-badge\&logo=google-chrome\&logoColor=white)
