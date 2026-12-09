@@ -527,7 +527,7 @@ See the `LICENSE` file for details.
 
 <div align="center">
 
-Made with ❤️ by **roshanxcvi**
+Made with ❤️ by **roshanxcvi** **Viraj**
 
 **Zenith AdBlocker v1.3.3 — Chrome MV3**
 
