@@ -12,6 +12,13 @@
 
 [![Available in the Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Add%20to%20Chrome-00e676?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/zenith-adblocker-%E2%80%94-ad-blo/eakononkmmopglmbeckclomenajendjo)
 
+<a href="https://www.producthunt.com/products/zenith-adblocker?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-zenith-adblocker" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1362367&amp;theme=dark">
+    <img alt="Zenith AdBlocker - private ad &amp; tracker blocking for Chrome | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1362367&amp;theme=light">
+  </picture>
+</a>
+
 Zenith is a Chrome Manifest V3 privacy-focused ad blocker with network blocking, cosmetic filtering, tracker protection, fingerprint protection, cookie popup handling, per-site controls, local dashboard analytics, and local-only settings.
 
 ### ⬇️ [Install Zenith from the Chrome Web Store](https://chromewebstore.google.com/detail/zenith-adblocker-%E2%80%94-ad-blo/eakononkmmopglmbeckclomenajendjo)
